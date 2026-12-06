@@ -1,5 +1,5 @@
 // QuakeReady Almaty — offline cache. Bump VERSION when files change.
-const VERSION = "quakeready-v5";
+const VERSION = "quakeready-v6";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "og-image.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
