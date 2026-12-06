@@ -1,0 +1,15 @@
+{
+  "name": "QuakeReady Almaty — Дайын бол",
+  "short_name": "QuakeReady",
+  "description": "Семейный план, тревожный чемоданчик и ближайший пункт приёма на случай землетрясения в Алматы. Работает офлайн.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBFAF6",
+  "theme_color": "#C63F1B",
+  "lang": "ru",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
