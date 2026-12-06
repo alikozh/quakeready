@@ -211,6 +211,23 @@ nav.tabs .brand{display:none}#themeSlot{margin-left:auto}.status{flex-wrap:nowra
 nav.tabs{position:fixed;bottom:0;top:auto;left:0;right:0;border-top:1px solid var(--line);border-bottom:0;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px))}
 nav.tabs a{padding:8px 10px;font-size:14px}.demo{margin-left:0}}
 @media(prefers-reduced-motion:reduce){.meter i{transition:none}.seis{animation:none}}
+/* fallback for browsers without light-dark() (Safari < 17.5, older Chrome) */
+@supports not (color: light-dark(#000,#fff)){
+:root{--bg:#FBFAF6;--card:#FFFFFF;--ink:#14181F;--muted:#4F5866;--line:#DDD8CC;--sig:#C63F1B;--sigbg:#C63F1B;--sigsoft:#FBE6DC;--blue:#3D5A80;--bluesoft:#E4EAF2;--ok:#1F6B3A;--warn:#8A5A00;--warnbg:#FFF3D1}
+:root{--sky1:#CBDDF0;--sky2:#F8F3E9;--m1:#AFC2D8;--snow:#FFFFFF;--m2:#7891B0;--m3:#536C8E;--city:#26344A;--win:#F6D38A;--tree:#2E5A44;--ground:#1C2634}
+.theme-btn svg{color:#FF8A5C}
+html.hc{--line:#14181F;--sig:#A3300F}
+@media (prefers-color-scheme: dark){
+:root:not([data-theme=light]){--bg:#11151B;--card:#1A2029;--ink:#EEF1F4;--muted:#A9B3C0;--line:#2E3744;--sig:#FF7A4D;--sigbg:#E2582E;--sigsoft:#3A2219;--blue:#8FB0D8;--bluesoft:#1E2A3A;--ok:#6FD39A;--warn:#F2C14E;--warnbg:#3A3018}
+:root:not([data-theme=light]){--sky1:#0D1626;--sky2:#22324B;--m1:#33465F;--snow:#C7D4E5;--m2:#29394F;--m3:#1F2C40;--city:#111924;--win:#F2C14E;--tree:#1B3829;--ground:#0B1118}
+:root:not([data-theme=light]) .theme-btn svg{color:#C63F1B}
+html.hc:not([data-theme=light]){--line:#EEF1F4;--sig:#FF9B73}
+}
+:root[data-theme=dark]{--bg:#11151B;--card:#1A2029;--ink:#EEF1F4;--muted:#A9B3C0;--line:#2E3744;--sig:#FF7A4D;--sigbg:#E2582E;--sigsoft:#3A2219;--blue:#8FB0D8;--bluesoft:#1E2A3A;--ok:#6FD39A;--warn:#F2C14E;--warnbg:#3A3018}
+:root[data-theme=dark]{--sky1:#0D1626;--sky2:#22324B;--m1:#33465F;--snow:#C7D4E5;--m2:#29394F;--m3:#1F2C40;--city:#111924;--win:#F2C14E;--tree:#1B3829;--ground:#0B1118}
+:root[data-theme=dark] .theme-btn svg{color:#C63F1B}
+html.hc[data-theme=dark]{--line:#EEF1F4;--sig:#FF9B73}
+}
 </style>
 </head>
 <body>
